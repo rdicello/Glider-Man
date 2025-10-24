@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - FlyZone
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: New Layer 1
+    uniqueID: 521783523
+    locked: 0
+  - name: New Layer 2
+    uniqueID: 3651061395
+    locked: 0
+  - name: New Layer 3
+    uniqueID: 1438406643
+    locked: 0
+  - name: New Layer 4
+    uniqueID: 2400693299
+    locked: 0
+  - name: New Layer 5
+    uniqueID: 3893621979
+    locked: 0
+  m_RenderingLayers:
+  - Default

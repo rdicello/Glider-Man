@@ -1,0 +1,231 @@
+fileFormatVersion: 2
+guid: 58057914a1fd34ab7b1aff36b3fb689b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2433384867048809629
+    second: Design Flattened 1_0
+  - first:
+      213: -5505145770679702989
+    second: Design Flattened 1_1
+  - first:
+      213: -8390203707634170712
+    second: Design Flattened 1_2
+  - first:
+      213: 1191960470354141011
+    second: Design Flattened 1_3
+  - first:
+      213: 7737985357939230831
+    second: Design Flattened 1_4
+  - first:
+      213: -6364043250315612856
+    second: Design Flattened 1_5
+  - first:
+      213: -6489651789279441337
+    second: Design Flattened 1_6
+  - first:
+      213: 5055492743445755829
+    second: Design Flattened 1_7
+  - first:
+      213: -667867851541317704
+    second: Design Flattened 1_8
+  - first:
+      213: 9044287479052421697
+    second: Design Flattened 1_9
+  - first:
+      213: -2591657643024695410
+    second: Design Flattened 1_10
+  - first:
+      213: -9095255009076269042
+    second: Design Flattened 1_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Design Flattened 1_7
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 123
+        width: 336
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 113, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b736a17dd7b82640800000000000000
+      internalID: 5055492743445755829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design Flattened 1_8
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7f9ff3ab14bb6f0800000000000000
+      internalID: -667867851541317704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Design Flattened 1_11
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 0
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00ba6a02c927c180800000000000000
+      internalID: -9095255009076269042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ce2623ac76694436899d22b9602aaf37
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Design Flattened 1_0: -2433384867048809629
+      Design Flattened 1_1: -5505145770679702989
+      Design Flattened 1_10: -2591657643024695410
+      Design Flattened 1_11: -9095255009076269042
+      Design Flattened 1_2: -8390203707634170712
+      Design Flattened 1_3: 1191960470354141011
+      Design Flattened 1_4: 7737985357939230831
+      Design Flattened 1_5: -6364043250315612856
+      Design Flattened 1_6: -6489651789279441337
+      Design Flattened 1_7: 5055492743445755829
+      Design Flattened 1_8: -667867851541317704
+      Design Flattened 1_9: 9044287479052421697
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
